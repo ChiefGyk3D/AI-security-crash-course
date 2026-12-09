@@ -50,3 +50,7 @@ This repository is licensed under the GNU General Public License, version 3 (see
 ## Contact
 
 Everything is at [links.chiefgyk3d.com](https://links.chiefgyk3d.com).
+
+## Slides
+
+`slides/AI-and-Security-A-Crash-Course.pptx` is the full 41-slide deck with speaker notes. Each slide is an image, so the text is not editable in PowerPoint. Rebuild or retype the slides with your own company info and specifics before presenting; see `docs/customize-for-your-organization.md`.
