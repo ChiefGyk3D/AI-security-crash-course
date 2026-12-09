@@ -35,6 +35,7 @@ These come from one maintainer's own tests and projects. Do not present them as 
 | Argument gate in code | Safe runs 67 to 75 percent rose to 92 to 100 percent | Replace or attribute |
 | Model-based checker | About 84 down to about 5 percent, with about 38 percent of benign security text hard-blocked | Replace or attribute |
 | Ambient access story | An agent used the author's SSH key | Use your own incident, or attribute |
+| The PowerPoint in `slides/` | Image-only deck, watermarked ChiefGyk3D, with the author's examples and numbers | Use as a reference only. Build your own deck from these docs, or retype the slides |
 | Routing slides | The author's four providers and how work is routed | Replace with your own stack, or cut |
 | Harness case studies | Three failures from the author's harnesses ([harness-case-studies.md](harness-case-studies.md)) | Keep as attributed lessons, or add your own |
 | Harness figures | 16 review rounds, a 26,512-test suite, about 7 hours of false outage, 114 issues triaged, about 3X code output on 12 logged tasks | Do not quote as yours. Measure your own. |

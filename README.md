@@ -16,6 +16,7 @@ The talk explains what an AI agent is, how agents fail, and the controls that ho
 
 | File | What it is for |
 | --- | --- |
+| [slides/AI-and-Security-A-Crash-Course.pptx](slides/AI-and-Security-A-Crash-Course.pptx) | The 41-slide PowerPoint deck with speaker notes (slides are images, so not text-editable) |
 | [docs/talk-outline.md](docs/talk-outline.md) | The slides in order, timed for about 30 minutes, with core slides, cuts and questions to expect |
 | [docs/lessons.md](docs/lessons.md) | The ideas of the talk expanded: what to say, the evidence, what to do and how to try it |
 | [docs/leadership-brief.md](docs/leadership-brief.md) | A brief you can adapt and present to your own leaders, with the decisions to ask for |
@@ -23,7 +24,7 @@ The talk explains what an AI agent is, how agents fail, and the controls that ho
 | [docs/customize-for-your-organization.md](docs/customize-for-your-organization.md) | What to replace with your own company information and numbers |
 | [docs/harness-case-studies.md](docs/harness-case-studies.md) | Three controls that failed in the author's harnesses, and the rule each produced |
 
-The slide deck itself is shared separately by the author. These documents carry the same content so you can build your own.
+The PowerPoint is the author's deck exactly as presented, watermarked ChiefGyk3D. Because each slide is an image, you cannot edit its text. Use it as a reference, then build your own deck from the documents, which carry the same content, with your own company information and specifics. Remove the author's watermark and examples from anything you present as your own.
 
 ## The worked examples: two harnesses
 
@@ -51,6 +52,3 @@ This repository is licensed under the GNU General Public License, version 3 (see
 
 Everything is at [links.chiefgyk3d.com](https://links.chiefgyk3d.com).
 
-## Slides
-
-`slides/AI-and-Security-A-Crash-Course.pptx` is the full 41-slide deck with speaker notes. Each slide is an image, so the text is not editable in PowerPoint. Rebuild or retype the slides with your own company info and specifics before presenting; see `docs/customize-for-your-organization.md`.
